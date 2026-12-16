@@ -9,7 +9,9 @@ Why ensembles work, before any ensemble. Voting classifiers, Bagging and the smo
 
  OER Module:
 
-Instructor Module: Ensemble Approach https://colab.research.google.com/drive/1RemUhuJ23SmkCaHO5t9s4rSiPIpq_6cF
-PML-RASBT Chapter 7 - Combining Different Models for Ensemble Learning https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch07/ch07.ipynb
+Instructor Module: 
+Ensemble Approach https://colab.research.google.com/drive/1RemUhuJ23SmkCaHO5t9s4rSiPIpq_6cF
+PML-RASBT Chapter 7 - Combining Different Models for Ensemble Learning 
+https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch07/ch07.ipynb
 ISL Ch -8 8.3 Lab: Tree-Based Methods
 PDS-Jake Ch-5 Random Forest https://jakevdp.github.io/PythonDataScienceHandbook/05.08-random-forests.html
