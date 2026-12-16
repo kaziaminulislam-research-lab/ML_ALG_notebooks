@@ -1,0 +1,23 @@
+Unsupervised Learning and Clustering
+
+Primary Outcome:
+
+Upon completion of this module, students will be able to implement, tune, and critically evaluate unsupervised learning algorithms — including K-means clustering, Gaussian Mixture Models (GMM), and Principal Component Analysis (PCA) — on real, unlabeled datasets, and justify their choice of algorithm, hyperparameters, and validation strategy based on data geometry and problem constraints.
+
+Suggested assessment: a lab notebook in which the student applies the full pipeline to an assigned unlabeled dataset, reports internal validation metrics (silhouette, BIC) and external metrics and defends the final model selection.
+
+Learning Module:
+
+Instructor Notebook: Hierarchical clustering
+https://colab.research.google.com/drive/1q825Hni0cmIA_My2YlRPVuMiupjB1vml
+
+PML-RASBT Chapter 5 - Compressing Data via Dimensionality Reduction https://github.com/rasbt/python-machine-learning-book-3rd edition/blob/master/ch05/ch05.ipynb
+PML-RASBT Chapter 11 - Working with Unlabeled Data – Clustering Analysis https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch11/ch11.ipynb
+PDS-Jake Ch-5 k-Means Clustering
+https://jakevdp.github.io/PythonDataScienceHandbook/05.11-k-means.html
+
+PDS-Jake Ch-5 Gaussian Mixture Models
+https://jakevdp.github.io/PythonDataScienceHandbook/05.12-gaussian-mixtures.html
+
+ISL Chapter 12 Lab materials
+12.5 Lab: Unsupervised Learning
